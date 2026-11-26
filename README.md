@@ -53,12 +53,6 @@ A linear regression on 2008–2017 scores projects 2018 for the 10 highest-risk 
 - **Historical states** (Yugoslavia, USSR, East/West Germany and others) are kept under their historical names and do not appear on a modern map.
 - The data ends in 2017.
 
-## What I would do with more time
-
-- Add economic and political indicators (GDP, conflict data, governance scores) as predictors.
-- Replace the linear model with a time-series model (for example ARIMA) and compare it against the baseline.
-- Test how sensitive the rankings are to different weights.
-- Score regions directly, instead of averaging country scores.
 
 ## Data
 
